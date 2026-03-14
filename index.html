@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Food Ingredient Finder</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>🍽️ Food Ingredient Finder</h1>
+<p>Search any food → Get ingredients & recipe instantly</p>
+</header>
+
+<div class="container">
+
+<div class="search-box">
+<input type="text" id="foodInput" placeholder="Enter any food name (Pizza, Biryani, Dosa...)">
+<button onclick="searchFood()">Search</button>
+</div>
+
+<div class="loading" id="loading">
+<i class="fas fa-spinner fa-spin"></i>
+<p>Searching food...</p>
+</div>
+
+<div class="no-results" id="noResults">
+<h3>No food found 😢</h3>
+<p>Try another name</p>
+</div>
+
+<div class="result" id="result">
+<h2 id="foodName"></h2>
+<p id="foodArea"></p>
+
+<img id="foodImage">
+
+<h3>🧂 Ingredients</h3>
+<ul id="ingredients"></ul>
+
+<h3>👨‍🍳 Recipe Steps</h3>
+<ol id="steps"></ol>
+
+<div id="video"></div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2025 Food Ingredient Finder | Powered by TheMealDB API</p>
+</footer>
+
+</body>
+<script src="script.js"></script>
+</html>
